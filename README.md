@@ -4,7 +4,7 @@ A static, responsive website and student dashboard for Brownsville Kuk Sool Won 
 
 - **Live site:** [https://jasytionline.github.io/r73-ksw-dashboard/](https://jasytionline.github.io/r73-ksw-dashboard/)
 - **Repository:** [https://github.com/JASYTIONLINE/r73-ksw-dashboard](https://github.com/JASYTIONLINE/r73-ksw-dashboard)
-- **Project reflection:** [REFLECTION.md](REFLECTION.md)
+- **Project reflection:** [REFLECTION.md](reflection.md)
 - **Course milestone:** CMPA 4303 Project 02: Final MVP
 
 ## P02 Delivery Package
@@ -12,7 +12,7 @@ Project 02 asks for three deliverables, and this repository is organized around 
 
 - **Deployed, functional project:** The project is published through GitHub Pages at the live URL above.
 - **Expanded README:** This document is the source-of-truth project contract for the final MVP. It explains what the project is, why it exists, how to access it, what tools were used, what features are promised, and what changed from P01 to P02.
-- **Reflection document:** [REFLECTION.md](REFLECTION.md) is a separate personal reflection covering decisions, what worked, what I would change, and what I learned.
+- **Reflection document:** [REFLECTION.md](reflection.md) is a separate personal reflection covering decisions, what worked, what I would change, and what I learned.
 
 ## What Is This?
 This is a static website built with HTML, CSS, and vanilla JavaScript for Brownsville Kuk Sool Won. It combines a public-facing school website with a student-facing training dashboard.
